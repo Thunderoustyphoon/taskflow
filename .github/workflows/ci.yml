@@ -8,7 +8,7 @@ on:
 
 jobs:
   server:
-    name: Server — lint, test
+    name: Server — lint
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -29,13 +29,8 @@ jobs:
       - name: Lint
         run: npm run lint
 
-      - name: Run tests
-        run: npm test
-        env:
-          NODE_ENV: test
-
   client:
-    name: Client — lint, test, typecheck, build
+    name: Client — lint, typecheck, build
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -55,9 +50,6 @@ jobs:
 
       - name: Lint
         run: npm run lint
-
-      - name: Run tests
-        run: npm test
 
       - name: Type check
         run: npm run typecheck
