@@ -1,0 +1,14 @@
+node_modules
+.env
+.env.*
+!.env.example
+*.log
+dist
+coverage
+src/**/__tests__
+src/**/*.test.*
+src/test
+*.md
+!README.md
+.git
+.gitignore

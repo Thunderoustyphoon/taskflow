@@ -1,0 +1,14 @@
+node_modules
+.env
+.env.*
+!.env.example
+*.log
+logs
+__tests__
+coverage
+.nyc_output
+seeds
+*.md
+!README.md
+.git
+.gitignore
